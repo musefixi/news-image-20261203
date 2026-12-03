@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261203/musefixi/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/musefixi/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-One 1024×1024 image summing up Thursday 3 December 2026: Kim Jong Un arrives in Beijing for his first state visit to China in 15 years and is welcomed by Xi Jinping; a migrant boat capsizes off Mauritania with at least 224 people reported dead; India's Lok Sabha passes the Delimitation Bill 363–166, enlarging Parliament to 850 seats with a 33% women's quota; a magnitude 7.5 earthquake strikes near Alaska's Aleutian Islands and a tsunami warning is issued; and a UN inquiry finds reasonable grounds to believe Israel committed war crimes in Lebanon. Each story was verified against reporting dated 3 December 2026. The image is drawn with code (generate.py, Pillow) in a newsprint front-page style, and main.ts copies it to the output directory.
+One 1024×1024 image summing up Thursday 3 December 2026: Germany readies a €6.7 billion ($7.3 billion) space defence package; Israeli forces pull down six settler outposts in the West Bank; Trump signs off on US military aid for Syria; Japan's services PMI eases to a six-month low of 50.9; and a US judge approves a $35 million settlement between the Epstein estate and accusers. Each story was verified against Reuters reporting dated 3 December 2026. The image is drawn with code (generate.py, Pillow) in a newsprint front-page style, and main.ts copies it to the output directory.
 
 ## Run it
 
